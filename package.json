@@ -1,0 +1,22 @@
+{
+  "name": "sql-db-validation-qa",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript + PostgreSQL end-to-end API & database validation test suite",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --reporter=list",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.2.15",
+    "@playwright/test": "^1.50.0",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.11.10",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
